@@ -1,0 +1,191 @@
+[
+  {
+    "file": "data/expanded/D01.wav",
+    "source_name": "B_MAG01_EU_FN_FED01_201.wav",
+    "nominal_group": "MAG01",
+    "owner_group": "FED01",
+    "sha256": "e7a4fb8117e57038ebd485cfb141736bd961c0c35cdfb9f09f1d2c4b8ca07ce1"
+  },
+  {
+    "file": "data/expanded/D02.wav",
+    "source_name": "B_MIN01_EU_FN_BEN01_104.wav",
+    "nominal_group": "MIN01",
+    "owner_group": "BEN01",
+    "sha256": "f39203af2cf1d14cede9df02bc11adb992f76e9cb63dfe92a497469b217b7ad3"
+  },
+  {
+    "file": "data/expanded/D03.wav",
+    "source_name": "F_MAG01_EU_FN_FED01_301.wav",
+    "nominal_group": "MAG01",
+    "owner_group": "FED01",
+    "sha256": "d8ce09a3f0938002adf2e275bd0e9eef5105e492abb39b6870ce2d4aa653e189"
+  },
+  {
+    "file": "data/expanded/D05.wav",
+    "source_name": "B_MIN01_EU_FN_BEN01_102.wav",
+    "nominal_group": "MIN01",
+    "owner_group": "BEN01",
+    "sha256": "f2429b900bc99cf7158f18cbccff8c66f78c6fe443ce619aa09fc76f9723469d"
+  },
+  {
+    "file": "data/expanded/D06.wav",
+    "source_name": "F_IND01_EU_FN_ELI01_201.wav",
+    "nominal_group": "IND01",
+    "owner_group": "ELI01",
+    "sha256": "ad5796b2d6f6bf866f1c3146b396060da696dca2341b2b66763457e93cf25ece"
+  },
+  {
+    "file": "data/expanded/D07.wav",
+    "source_name": "F_MAT01_EU_FN_RIT01_103.wav",
+    "nominal_group": "MAT01",
+    "owner_group": "RIT01",
+    "sha256": "550912cfdffbf40acb4ed8e74bc1f1ae07d1bcf4f3ca2d2f10146c3bcf95a133"
+  },
+  {
+    "file": "data/expanded/D08.wav",
+    "source_name": "B_MAT01_EU_FN_RIT01_102.wav",
+    "nominal_group": "MAT01",
+    "owner_group": "RIT01",
+    "sha256": "a87a2ba6a2b19e5fd917f16f7eca1a49beb9182050daa907c4440f6b7f394412"
+  },
+  {
+    "file": "data/expanded/D09.wav",
+    "source_name": "B_IND01_EU_FN_ELI01_101.wav",
+    "nominal_group": "IND01",
+    "owner_group": "ELI01",
+    "sha256": "65442e1774c18244ea47f07a08c0eb3928b96733a48f2d211c99ef81a4515796"
+  },
+  {
+    "file": "data/expanded/D10.wav",
+    "source_name": "F_MIN01_EU_FN_BEN01_103.wav",
+    "nominal_group": "MIN01",
+    "owner_group": "BEN01",
+    "sha256": "53bc0fe0aac3b2f623b23093e961810f77df222defbe845c34dde533aaab0ea1"
+  },
+  {
+    "file": "data/expanded/D12.wav",
+    "source_name": "B_MIN01_EU_FN_BEN01_103.wav",
+    "nominal_group": "MIN01",
+    "owner_group": "BEN01",
+    "sha256": "1915fca5b77905f7a4056bf32ca922d3c231e3b5e0df490d93151e10a453d4e9"
+  },
+  {
+    "file": "data/expanded/D13.wav",
+    "source_name": "F_MAT01_EU_FN_RIT01_102.wav",
+    "nominal_group": "MAT01",
+    "owner_group": "RIT01",
+    "sha256": "08f4dbbf336a578eb1f1fc48c781385ce588bb22fc31c839c2ae20aecf85edfb"
+  },
+  {
+    "file": "data/expanded/D14.wav",
+    "source_name": "F_SPI01_EU_MN_NAI01_301.wav",
+    "nominal_group": "SPI01",
+    "owner_group": "NAI01",
+    "sha256": "d58c64f1d398668df41d53099bb591254e42cc6f4e21d654ce2b9e409d310a5f"
+  },
+  {
+    "file": "data/expanded/D15.wav",
+    "source_name": "B_MAG01_EU_FN_FED01_102.wav",
+    "nominal_group": "MAG01",
+    "owner_group": "FED01",
+    "sha256": "5d5d6976d60a52f9bfcf858a664ab8f91e70e01d419bc789443eed266851e607"
+  },
+  {
+    "file": "data/expanded/D16.wav",
+    "source_name": "F_IND01_EU_FN_ELI01_202.wav",
+    "nominal_group": "IND01",
+    "owner_group": "ELI01",
+    "sha256": "3ae92c09ec4a709c38a8238541e0380ec0a7df9c9dc87b1ffb98335a0b2f2297"
+  },
+  {
+    "file": "data/expanded/D17.wav",
+    "source_name": "B_IND01_EU_FN_ELI01_201.wav",
+    "nominal_group": "IND01",
+    "owner_group": "ELI01",
+    "sha256": "749a7e686bd75cd8f81839c937b6e4e97cad0faba46bf36d90e30b14cf5066e2"
+  },
+  {
+    "file": "data/expanded/D18.wav",
+    "source_name": "B_SPI01_EU_MN_NAI01_301.wav",
+    "nominal_group": "SPI01",
+    "owner_group": "NAI01",
+    "sha256": "60d0ae30f24231c288492aed9d1d7196dfe831bb580124f500f03a8bcd487087"
+  },
+  {
+    "file": "data/expanded/D20.wav",
+    "source_name": "F_MAG01_EU_FN_FED01_201.wav",
+    "nominal_group": "MAG01",
+    "owner_group": "FED01",
+    "sha256": "d1e45b91119f18197f9b0efd7fd96ca9185ead7645afbf33660f2e59260b8e11"
+  },
+  {
+    "file": "data/expanded/D21.wav",
+    "source_name": "B_MAT01_EU_FN_RIT01_301.wav",
+    "nominal_group": "MAT01",
+    "owner_group": "RIT01",
+    "sha256": "75591331586aa62fd9fa92594bfb42c1a126b5139061da5d8960ab5bfe3c0952"
+  },
+  {
+    "file": "data/expanded/D22.wav",
+    "source_name": "F_IND01_EU_FN_ELI01_301.wav",
+    "nominal_group": "IND01",
+    "owner_group": "ELI01",
+    "sha256": "f8c25e0908ae07950f7c3ca6fedc9ab0ebc7a6b9c1400f5a74fa66dcf182bf47"
+  },
+  {
+    "file": "data/expanded/D23.wav",
+    "source_name": "F_MAG01_EU_FN_FED01_102.wav",
+    "nominal_group": "MAG01",
+    "owner_group": "FED01",
+    "sha256": "afb438b1a65aa1e22922c0eceaf639327bd6a6f03aed44abc2eb33f40fb4f272"
+  },
+  {
+    "file": "data/expanded/D24.wav",
+    "source_name": "B_MAG01_EU_FN_FED01_301.wav",
+    "nominal_group": "MAG01",
+    "owner_group": "FED01",
+    "sha256": "2c8d3fa9350f2886981ccf747eee667135ae180de6d86bc1ddd63a998ff37d54"
+  },
+  {
+    "file": "data/expanded/D25.wav",
+    "source_name": "B_MAT01_EU_FN_RIT01_201.wav",
+    "nominal_group": "MAT01",
+    "owner_group": "RIT01",
+    "sha256": "b099dd3d7ef7368c79f7931a755c989f00b2670bf5163f6ea8349575fd1ef08d"
+  },
+  {
+    "file": "data/expanded/D26.wav",
+    "source_name": "F_SPI01_EU_MN_NAI01_201.wav",
+    "nominal_group": "SPI01",
+    "owner_group": "NAI01",
+    "sha256": "1b8271ef2112761e75ef6f62a1642e083dd3e7b3876c6f2f40c0ee0420cdb55b"
+  },
+  {
+    "file": "data/expanded/D28.wav",
+    "source_name": "B_SPI01_EU_MN_NAI01_102.wav",
+    "nominal_group": "SPI01",
+    "owner_group": "NAI01",
+    "sha256": "d789a21931b3b8418020411f7117211bdb20c8e199866d95e6510499b6064bfe"
+  },
+  {
+    "file": "data/day1/catmeows/B_DAK01_MC_FN_SIM01_102.wav",
+    "source_name": "B_DAK01_MC_FN_SIM01_102.wav",
+    "nominal_group": "DAK01",
+    "owner_group": "SIM01",
+    "sha256": "a81eacaee2216f8f6e8dc0d4cab414d007a37c432b15c2294f29d7e8282898d5"
+  },
+  {
+    "file": "data/day1/catmeows/F_DAK01_MC_FN_SIM01_301.wav",
+    "source_name": "F_DAK01_MC_FN_SIM01_301.wav",
+    "nominal_group": "DAK01",
+    "owner_group": "SIM01",
+    "sha256": "0d1b3765d81673c00b01839ab70fb4cc06670418b1b4a7401da1a5a0d2dc2ae9"
+  },
+  {
+    "file": "data/day1/catmeows/I_DAK01_MC_FN_SIM01_101.wav",
+    "source_name": "I_DAK01_MC_FN_SIM01_101.wav",
+    "nominal_group": "DAK01",
+    "owner_group": "SIM01",
+    "sha256": "e523e76559f3f8cacb887381d7009ba3a1428679a3237a193f9464be883fcc44"
+  }
+]

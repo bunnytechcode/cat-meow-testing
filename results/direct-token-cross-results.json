@@ -1,0 +1,4608 @@
+{
+  "eligible": 27,
+  "nominal_groups": 6,
+  "owner_groups": 6,
+  "tiles": 281,
+  "near_tiles": 276,
+  "per_code_groups": [
+    4,
+    4,
+    4,
+    2,
+    4,
+    6,
+    0,
+    5
+  ],
+  "per_code_tiles": [
+    23,
+    27,
+    43,
+    10,
+    12,
+    59,
+    0,
+    107
+  ],
+  "tile_order": {
+    "tokens": {
+      "observed_counts": [
+        [
+          8,
+          1,
+          1,
+          0,
+          1,
+          6,
+          0,
+          0
+        ],
+        [
+          1,
+          13,
+          1,
+          0,
+          1,
+          2,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          31,
+          0,
+          2,
+          4,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          4,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          2,
+          1,
+          1,
+          1,
+          0,
+          3
+        ],
+        [
+          7,
+          3,
+          2,
+          3,
+          0,
+          35,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          7,
+          4,
+          1,
+          0,
+          6,
+          0,
+          82
+        ]
+      ],
+      "null_mean_counts": [
+        [
+          6.8355,
+          0.3205,
+          0.1155,
+          0.3,
+          1.577,
+          6.4815,
+          0.0,
+          3.4005
+        ],
+        [
+          0.596,
+          8.6335,
+          3.7425,
+          0.0,
+          1.6825,
+          4.729,
+          0.0,
+          5.4025
+        ],
+        [
+          0.1385,
+          3.5145,
+          16.872,
+          0.0805,
+          1.0835,
+          3.473,
+          0.0,
+          13.132
+        ],
+        [
+          0.169,
+          0.029,
+          0.0,
+          3.145,
+          0.0,
+          2.173,
+          0.0,
+          2.3705
+        ],
+        [
+          2.0145,
+          1.811,
+          1.3605,
+          1.0,
+          0.894,
+          2.7025,
+          0.0,
+          1.8605
+        ],
+        [
+          6.055,
+          4.5985,
+          2.98,
+          2.8365,
+          1.866,
+          21.347,
+          0.0,
+          11.413
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.417,
+          5.405,
+          13.2485,
+          2.175,
+          1.687,
+          13.0625,
+          0.0,
+          61.269
+        ]
+      ],
+      "null_sd_counts": [
+        [
+          1.180863984546904,
+          0.46666877975712234,
+          0.31962438893175754,
+          0.45825756949557944,
+          0.8485699735437188,
+          1.4644650047030707,
+          0.0,
+          0.9829037338417179
+        ],
+        [
+          0.6170769806110166,
+          1.584038430720661,
+          1.3989974088610677,
+          0.0,
+          0.9933245944805793,
+          1.2761500695451171,
+          0.0,
+          1.372768644018354
+        ],
+        [
+          0.3454240147992042,
+          1.400282025164934,
+          1.9317391128203585,
+          0.2720657089748712,
+          0.829775722710658,
+          1.1389780507103662,
+          0.0,
+          1.9988936940217745
+        ],
+        [
+          0.37475191794039037,
+          0.16780643611018287,
+          0.0,
+          0.8264230151683856,
+          0.0,
+          0.7308016146670827,
+          0.0,
+          0.6412719781808692
+        ],
+        [
+          0.9461975216623685,
+          1.0267808919141415,
+          0.9436841367745972,
+          0.0,
+          0.7026834280100882,
+          1.029559978825908,
+          0.0,
+          0.8723759224096044
+        ],
+        [
+          1.4795185027568922,
+          1.2269057624773008,
+          1.169871787846844,
+          0.7795946061896462,
+          0.8390732983476502,
+          2.1657772276944782,
+          0.0,
+          1.8426695308708816
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.1023207337249912,
+          1.3605054207903882,
+          1.9686918880312376,
+          0.775483720009645,
+          0.8797903159275935,
+          1.8255393038770762,
+          0.0,
+          2.853530970569613
+        ]
+      ],
+      "pair_p_max": [
+        [
+          1.0,
+          0.9980009995002499,
+          0.3193403298350825,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.043478260869565216
+        ],
+        [
+          1.0,
+          0.3248375812093953,
+          0.8770614692653673,
+          1.0,
+          1.0,
+          0.7931034482758621,
+          1.0,
+          0.9995002498750625
+        ],
+        [
+          1.0,
+          0.4257871064467766,
+          0.0004997501249375312,
+          1.0,
+          0.9995002498750625,
+          1.0,
+          1.0,
+          0.02948525737131434
+        ],
+        [
+          0.7726136931534233,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9855072463768116,
+          1.0,
+          0.8025987006496752
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9810094952523738,
+          1.0,
+          0.999000499750125
+        ],
+        [
+          1.0,
+          0.9995002498750625,
+          1.0,
+          1.0,
+          0.712143928035982,
+          0.0004997501249375312,
+          1.0,
+          0.02948525737131434
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.777111444277861,
+          0.9995002498750625,
+          0.02948525737131434,
+          0.9945027486256871,
+          0.8960519740129935,
+          0.03248375812093953,
+          1.0,
+          0.0004997501249375312
+        ]
+      ],
+      "global_all": {
+        "statistic": 318.5285777102811,
+        "p": 0.0004997501249375312
+      },
+      "global_offdiagonal": {
+        "statistic": 166.48328324177038,
+        "p": 0.0004997501249375312
+      },
+      "calls": 27,
+      "adjacent_pairs": 254,
+      "self_pairs": 174,
+      "null_self_mean": 118.99599999999998,
+      "distinct_pairs": 80
+    },
+    "smooth_tokens": {
+      "observed_counts": [
+        [
+          13,
+          0,
+          0,
+          0,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          12,
+          1,
+          0,
+          1,
+          2,
+          0,
+          3
+        ],
+        [
+          0,
+          0,
+          31,
+          0,
+          1,
+          2,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          5,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          2,
+          1,
+          0,
+          1,
+          3,
+          1,
+          0,
+          3
+        ],
+        [
+          2,
+          3,
+          0,
+          2,
+          0,
+          45,
+          0,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2,
+          4,
+          4,
+          1,
+          0,
+          5,
+          0,
+          95
+        ]
+      ],
+      "null_mean_counts": [
+        [
+          8.585,
+          0.0,
+          0.0,
+          0.302,
+          1.6775,
+          4.1175,
+          0.0,
+          2.6555
+        ],
+        [
+          0.0,
+          8.2125,
+          1.662,
+          0.0,
+          1.151,
+          5.735,
+          0.0,
+          3.243
+        ],
+        [
+          0.0,
+          1.855,
+          15.8825,
+          0.0,
+          0.3755,
+          2.054,
+          0.0,
+          14.024
+        ],
+        [
+          0.169,
+          0.0,
+          0.0,
+          2.758,
+          0.0,
+          2.1725,
+          0.0,
+          2.683
+        ],
+        [
+          1.9355,
+          1.305,
+          0.337,
+          1.0,
+          1.6935,
+          2.742,
+          0.0,
+          2.6105
+        ],
+        [
+          3.386,
+          5.2555,
+          1.783,
+          3.0095,
+          1.4255,
+          28.481,
+          0.0,
+          10.7455
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          4.238,
+          3.037,
+          14.3095,
+          2.5675,
+          2.3745,
+          12.125,
+          0.0,
+          70.3245
+        ]
+      ],
+      "null_sd_counts": [
+        [
+          1.2344128158764351,
+          0.0,
+          0.0,
+          0.4591252552408812,
+          0.7317743846295819,
+          1.1733259351092473,
+          0.0,
+          0.9142317813333711
+        ],
+        [
+          0.0,
+          1.4277057645047264,
+          0.9538113020928253,
+          0.0,
+          0.7308891844869476,
+          1.2995287607436803,
+          0.0,
+          1.0377624969134323
+        ],
+        [
+          0.0,
+          1.0049751240702478,
+          1.9392508218381699,
+          0.0,
+          0.4842517423819971,
+          0.7707684477195459,
+          0.0,
+          1.8895565617361145
+        ],
+        [
+          0.37475191794039037,
+          0.0,
+          0.0,
+          0.6938558928192589,
+          0.0,
+          0.7305776823856543,
+          0.0,
+          0.5123582730863232
+        ],
+        [
+          0.81138138381405,
+          0.8209598041317222,
+          0.4726848844632109,
+          0.0,
+          0.7645637645088963,
+          0.9987171771828026,
+          0.0,
+          0.9668452564914239
+        ],
+        [
+          1.0261598316051832,
+          1.2626241523113475,
+          0.8461152403780406,
+          0.7010062410563762,
+          0.6280523465444572,
+          2.0894111610690613,
+          0.0,
+          1.5930253450589005
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0655308536123997,
+          1.0366441047919965,
+          1.8505971333599436,
+          0.5589666805812283,
+          0.9144669212169457,
+          1.5301552208844698,
+          0.0,
+          2.874752119748754
+        ]
+      ],
+      "pair_p_max": [
+        [
+          0.0034982508745627187,
+          1.0,
+          1.0,
+          1.0,
+          0.4642678660669665,
+          1.0,
+          1.0,
+          0.09095452273863068
+        ],
+        [
+          1.0,
+          0.19890054972513743,
+          1.0,
+          1.0,
+          1.0,
+          0.09745127436281859,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          0.8395802098950524,
+          0.0004997501249375312,
+          1.0,
+          0.9995002498750625,
+          1.0,
+          1.0,
+          0.0004997501249375312
+        ],
+        [
+          0.6291854072963519,
+          1.0,
+          1.0,
+          0.049475262368815595,
+          1.0,
+          0.07246376811594203,
+          1.0,
+          0.0399800099950025
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.9485257371314343,
+          0.9225387306346826,
+          1.0,
+          1.0
+        ],
+        [
+          0.999000499750125,
+          0.8840579710144928,
+          0.7021489255372314,
+          0.9955022488755623,
+          0.5132433783108445,
+          0.0004997501249375312,
+          1.0,
+          0.0004997501249375312
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.7186406796601699,
+          1.0,
+          0.0004997501249375312,
+          0.1374312843578211,
+          0.2353823088455772,
+          0.0004997501249375312,
+          1.0,
+          0.0004997501249375312
+        ]
+      ],
+      "global_all": {
+        "statistic": 438.46635624912295,
+        "p": 0.0004997501249375312
+      },
+      "global_offdiagonal": {
+        "statistic": 214.9000175927531,
+        "p": 0.0004997501249375312
+      },
+      "calls": 27,
+      "adjacent_pairs": 254,
+      "self_pairs": 204,
+      "null_self_mean": 135.937,
+      "distinct_pairs": 50
+    }
+  },
+  "run_order": {
+    "tokens": {
+      "calls": 27,
+      "total_runs": 107,
+      "calls_with_multiple_admissible_orders": 17,
+      "sequence_examples": [
+        {
+          "group": "MAG01",
+          "source": "B_MAG01_EU_FN_FED01_201.wav",
+          "sequence": "EHFA",
+          "admissible_orders": 4
+        },
+        {
+          "group": "MIN01",
+          "source": "B_MIN01_EU_FN_BEN01_104.wav",
+          "sequence": "ACHFA",
+          "admissible_orders": 10
+        },
+        {
+          "group": "MAG01",
+          "source": "F_MAG01_EU_FN_FED01_301.wav",
+          "sequence": "ED",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MIN01",
+          "source": "B_MIN01_EU_FN_BEN01_102.wav",
+          "sequence": "FHF",
+          "admissible_orders": 1
+        },
+        {
+          "group": "IND01",
+          "source": "F_IND01_EU_FN_ELI01_201.wav",
+          "sequence": "ECEHB",
+          "admissible_orders": 2
+        },
+        {
+          "group": "MAT01",
+          "source": "F_MAT01_EU_FN_RIT01_103.wav",
+          "sequence": "HFCH",
+          "admissible_orders": 3
+        },
+        {
+          "group": "MAT01",
+          "source": "B_MAT01_EU_FN_RIT01_102.wav",
+          "sequence": "BECFB",
+          "admissible_orders": 10
+        },
+        {
+          "group": "IND01",
+          "source": "B_IND01_EU_FN_ELI01_101.wav",
+          "sequence": "HCF",
+          "admissible_orders": 2
+        },
+        {
+          "group": "MIN01",
+          "source": "F_MIN01_EU_FN_BEN01_103.wav",
+          "sequence": "A",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MIN01",
+          "source": "B_MIN01_EU_FN_BEN01_103.wav",
+          "sequence": "HAF",
+          "admissible_orders": 2
+        },
+        {
+          "group": "MAT01",
+          "source": "F_MAT01_EU_FN_RIT01_102.wav",
+          "sequence": "HBHBHCFCEHBH",
+          "admissible_orders": 1620
+        },
+        {
+          "group": "SPI01",
+          "source": "F_SPI01_EU_MN_NAI01_301.wav",
+          "sequence": "DAFDFD",
+          "admissible_orders": 4
+        },
+        {
+          "group": "MAG01",
+          "source": "B_MAG01_EU_FN_FED01_102.wav",
+          "sequence": "EAFA",
+          "admissible_orders": 3
+        },
+        {
+          "group": "IND01",
+          "source": "F_IND01_EU_FN_ELI01_202.wav",
+          "sequence": "C",
+          "admissible_orders": 1
+        },
+        {
+          "group": "IND01",
+          "source": "B_IND01_EU_FN_ELI01_201.wav",
+          "sequence": "C",
+          "admissible_orders": 1
+        },
+        {
+          "group": "SPI01",
+          "source": "B_SPI01_EU_MN_NAI01_301.wav",
+          "sequence": "FHCFD",
+          "admissible_orders": 10
+        },
+        {
+          "group": "MAG01",
+          "source": "F_MAG01_EU_FN_FED01_201.wav",
+          "sequence": "HF",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAT01",
+          "source": "B_MAT01_EU_FN_RIT01_301.wav",
+          "sequence": "FBHBH",
+          "admissible_orders": 8
+        },
+        {
+          "group": "IND01",
+          "source": "F_IND01_EU_FN_ELI01_301.wav",
+          "sequence": "HCHBH",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAG01",
+          "source": "F_MAG01_EU_FN_FED01_102.wav",
+          "sequence": "HAFA",
+          "admissible_orders": 3
+        },
+        {
+          "group": "MAG01",
+          "source": "B_MAG01_EU_FN_FED01_301.wav",
+          "sequence": "EF",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAT01",
+          "source": "B_MAT01_EU_FN_RIT01_201.wav",
+          "sequence": "EBC",
+          "admissible_orders": 2
+        },
+        {
+          "group": "SPI01",
+          "source": "F_SPI01_EU_MN_NAI01_201.wav",
+          "sequence": "HFAFA",
+          "admissible_orders": 8
+        },
+        {
+          "group": "SPI01",
+          "source": "B_SPI01_EU_MN_NAI01_102.wav",
+          "sequence": "HDHBH",
+          "admissible_orders": 1
+        },
+        {
+          "group": "DAK01",
+          "source": "B_DAK01_MC_FN_SIM01_102.wav",
+          "sequence": "F",
+          "admissible_orders": 1
+        },
+        {
+          "group": "DAK01",
+          "source": "F_DAK01_MC_FN_SIM01_301.wav",
+          "sequence": "EABAF",
+          "admissible_orders": 10
+        },
+        {
+          "group": "DAK01",
+          "source": "I_DAK01_MC_FN_SIM01_101.wav",
+          "sequence": "BFBFAE",
+          "admissible_orders": 6
+        }
+      ],
+      "orders_2": {
+        "total": 80,
+        "global_p": 0.13993003498250875,
+        "global_statistic": 45.533809746632556,
+        "observed": [
+          {
+            "pattern": "AB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.4195,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.3815,
+            "p_max": 0.999000499750125
+          },
+          {
+            "pattern": "AD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.7475,
+            "p_max": 0.9135432283858071
+          },
+          {
+            "pattern": "AE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.403,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AF",
+            "count": 6,
+            "groups": 4,
+            "null_mean": 5.293,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 1.952,
+            "p_max": 0.6921539230384808
+          },
+          {
+            "pattern": "BA",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.835,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.2515,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.7485,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BF",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 2.6725,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BH",
+            "count": 7,
+            "groups": 3,
+            "null_mean": 5.773,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.501,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.853,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.202,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CE",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 1.4585,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CF",
+            "count": 4,
+            "groups": 3,
+            "null_mean": 1.536,
+            "p_max": 0.22688655672163918
+          },
+          {
+            "pattern": "CH",
+            "count": 3,
+            "groups": 3,
+            "null_mean": 3.999,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DA",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.5125,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 2.072,
+            "p_max": 0.9820089955022488
+          },
+          {
+            "pattern": "DH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EA",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 1.7775,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.921,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EC",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 1.9395,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ED",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 2.43,
+            "p_max": 0.9960019990004998
+          },
+          {
+            "pattern": "EH",
+            "count": 3,
+            "groups": 3,
+            "null_mean": 1.461,
+            "p_max": 0.889055472263868
+          },
+          {
+            "pattern": "FA",
+            "count": 7,
+            "groups": 4,
+            "null_mean": 4.696,
+            "p_max": 0.9620189905047476
+          },
+          {
+            "pattern": "FB",
+            "count": 3,
+            "groups": 2,
+            "null_mean": 2.2195,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FC",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 0.8975,
+            "p_max": 0.9940029985007496
+          },
+          {
+            "pattern": "FD",
+            "count": 3,
+            "groups": 1,
+            "null_mean": 2.36,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.45,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FH",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 3.3875,
+            "p_max": 0.9995002498750625
+          },
+          {
+            "pattern": "HA",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 2.4215,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HB",
+            "count": 7,
+            "groups": 3,
+            "null_mean": 5.817,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HC",
+            "count": 4,
+            "groups": 3,
+            "null_mean": 4.0315,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HD",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.1905,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 1.022,
+            "p_max": 0.9905047476261869
+          },
+          {
+            "pattern": "HF",
+            "count": 6,
+            "groups": 4,
+            "null_mean": 6.367,
+            "p_max": 1.0
+          }
+        ]
+      },
+      "orders_3": {
+        "total": 57,
+        "global_p": 0.0024987506246876563,
+        "global_statistic": 564.507460117088,
+        "observed": [
+          {
+            "pattern": "ABA",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.1105,
+            "p_max": 0.9560219890054973
+          },
+          {
+            "pattern": "ABE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2105,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ABF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0985,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ACA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0955,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ACF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.088,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ACH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.198,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ADF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.7475,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AEA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.4505,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1965,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AEF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.5845,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AFA",
+            "count": 3,
+            "groups": 2,
+            "null_mean": 1.444,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AFD",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.2525,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AFE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1645,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AFH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.237,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AHA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.5665,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AHC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.203,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AHF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 1.1825,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BAE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3715,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BAF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.4635,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BCB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.106,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BCE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.223,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BCF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.12,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BCH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2925,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BEA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.38,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.113,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BEC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.746,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BEF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3875,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BEH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1085,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFA",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.365,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.322,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0285,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1795,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3525,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BHB",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 1.134,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BHC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.761,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BHE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2535,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BHF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.488,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CAF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3005,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CAH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2005,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CBC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.004,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CBE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2275,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CBF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3155,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CBH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2875,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CDF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.202,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.726,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CEC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.002,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CEF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.122,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CEH",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 0.586,
+            "p_max": 0.993503248375812
+          },
+          {
+            "pattern": "CFA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1895,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CFB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.2205,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CFC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.002,
+            "p_max": 0.004497751124437781
+          },
+          {
+            "pattern": "CFD",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.301,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CFE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0215,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CFH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.291,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.21,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.693,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.062,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.103,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1565,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.9895,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DAD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.26,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DAF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.2525,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DFA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2475,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DFD",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.24,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DHB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EAB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.209,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EAF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.4095,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EBA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1885,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EBC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.7055,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EBF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.43,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EBH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.5815,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ECB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2155,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ECE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ECF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.1255,
+            "p_max": 0.9920039980009995
+          },
+          {
+            "pattern": "ECH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0775,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EFA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.924,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EFB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.213,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EFC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.017,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EFH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0785,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EHA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.252,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EHB",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 0.623,
+            "p_max": 0.999000499750125
+          },
+          {
+            "pattern": "EHC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1035,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EHF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.366,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FAD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2475,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FAE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.1715,
+            "p_max": 0.9995002498750625
+          },
+          {
+            "pattern": "FAF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.392,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FAH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2405,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FBA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3375,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FBC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.02,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FBE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.351,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FBF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.3305,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FBH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.57,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FCB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.027,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FCD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1125,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FCE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.02,
+            "p_max": 0.07596201899050475
+          },
+          {
+            "pattern": "FCF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.099,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FCH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.619,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FDA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.26,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FDF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.6845,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FEA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.159,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0225,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FEC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.011,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FEH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.073,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.249,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.613,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.98,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0875,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.118,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.2275,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HAC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1835,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HAF",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 2.238,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HBC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3235,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HBE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1455,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HBF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.359,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HBH",
+            "count": 6,
+            "groups": 3,
+            "null_mean": 3.914,
+            "p_max": 0.975512243878061
+          },
+          {
+            "pattern": "HCA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.205,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HCB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3065,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HCD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0895,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HCE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.107,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HCF",
+            "count": 3,
+            "groups": 3,
+            "null_mean": 0.907,
+            "p_max": 0.9845077461269365
+          },
+          {
+            "pattern": "HCH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 2.017,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HDF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1905,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HDH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2425,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.089,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.088,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.336,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.1875,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HFA",
+            "count": 3,
+            "groups": 3,
+            "null_mean": 1.2855,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HFB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.334,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HFC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.6445,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HFD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3065,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HFE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.0845,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HFH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.635,
+            "p_max": 1.0
+          }
+        ]
+      }
+    },
+    "smooth_tokens": {
+      "calls": 27,
+      "total_runs": 77,
+      "calls_with_multiple_admissible_orders": 13,
+      "sequence_examples": [
+        {
+          "group": "MAG01",
+          "source": "B_MAG01_EU_FN_FED01_201.wav",
+          "sequence": "EHFA",
+          "admissible_orders": 4
+        },
+        {
+          "group": "MIN01",
+          "source": "B_MIN01_EU_FN_BEN01_104.wav",
+          "sequence": "FHA",
+          "admissible_orders": 2
+        },
+        {
+          "group": "MAG01",
+          "source": "F_MAG01_EU_FN_FED01_301.wav",
+          "sequence": "ED",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MIN01",
+          "source": "B_MIN01_EU_FN_BEN01_102.wav",
+          "sequence": "FHF",
+          "admissible_orders": 1
+        },
+        {
+          "group": "IND01",
+          "source": "F_IND01_EU_FN_ELI01_201.wav",
+          "sequence": "EHB",
+          "admissible_orders": 2
+        },
+        {
+          "group": "MAT01",
+          "source": "F_MAT01_EU_FN_RIT01_103.wav",
+          "sequence": "HCH",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAT01",
+          "source": "B_MAT01_EU_FN_RIT01_102.wav",
+          "sequence": "BCFB",
+          "admissible_orders": 3
+        },
+        {
+          "group": "IND01",
+          "source": "B_IND01_EU_FN_ELI01_101.wav",
+          "sequence": "HCF",
+          "admissible_orders": 2
+        },
+        {
+          "group": "MIN01",
+          "source": "F_MIN01_EU_FN_BEN01_103.wav",
+          "sequence": "A",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MIN01",
+          "source": "B_MIN01_EU_FN_BEN01_103.wav",
+          "sequence": "HF",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAT01",
+          "source": "F_MAT01_EU_FN_RIT01_102.wav",
+          "sequence": "HBHCH",
+          "admissible_orders": 1
+        },
+        {
+          "group": "SPI01",
+          "source": "F_SPI01_EU_MN_NAI01_301.wav",
+          "sequence": "DAFD",
+          "admissible_orders": 3
+        },
+        {
+          "group": "MAG01",
+          "source": "B_MAG01_EU_FN_FED01_102.wav",
+          "sequence": "EAF",
+          "admissible_orders": 2
+        },
+        {
+          "group": "IND01",
+          "source": "F_IND01_EU_FN_ELI01_202.wav",
+          "sequence": "C",
+          "admissible_orders": 1
+        },
+        {
+          "group": "IND01",
+          "source": "B_IND01_EU_FN_ELI01_201.wav",
+          "sequence": "C",
+          "admissible_orders": 1
+        },
+        {
+          "group": "SPI01",
+          "source": "B_SPI01_EU_MN_NAI01_301.wav",
+          "sequence": "FD",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAG01",
+          "source": "F_MAG01_EU_FN_FED01_201.wav",
+          "sequence": "HF",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAT01",
+          "source": "B_MAT01_EU_FN_RIT01_301.wav",
+          "sequence": "FBHB",
+          "admissible_orders": 3
+        },
+        {
+          "group": "IND01",
+          "source": "F_IND01_EU_FN_ELI01_301.wav",
+          "sequence": "HCEHBH",
+          "admissible_orders": 4
+        },
+        {
+          "group": "MAG01",
+          "source": "F_MAG01_EU_FN_FED01_102.wav",
+          "sequence": "HA",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAG01",
+          "source": "B_MAG01_EU_FN_FED01_301.wav",
+          "sequence": "EF",
+          "admissible_orders": 1
+        },
+        {
+          "group": "MAT01",
+          "source": "B_MAT01_EU_FN_RIT01_201.wav",
+          "sequence": "EBF",
+          "admissible_orders": 2
+        },
+        {
+          "group": "SPI01",
+          "source": "F_SPI01_EU_MN_NAI01_201.wav",
+          "sequence": "HFA",
+          "admissible_orders": 2
+        },
+        {
+          "group": "SPI01",
+          "source": "B_SPI01_EU_MN_NAI01_102.wav",
+          "sequence": "HDH",
+          "admissible_orders": 1
+        },
+        {
+          "group": "DAK01",
+          "source": "B_DAK01_MC_FN_SIM01_102.wav",
+          "sequence": "F",
+          "admissible_orders": 1
+        },
+        {
+          "group": "DAK01",
+          "source": "F_DAK01_MC_FN_SIM01_301.wav",
+          "sequence": "EAF",
+          "admissible_orders": 2
+        },
+        {
+          "group": "DAK01",
+          "source": "I_DAK01_MC_FN_SIM01_101.wav",
+          "sequence": "BFBE",
+          "admissible_orders": 3
+        }
+      ],
+      "orders_2": {
+        "total": 50,
+        "global_p": 0.09495252373813093,
+        "global_statistic": 37.976059686636475,
+        "observed": [
+          {
+            "pattern": "AD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.664,
+            "p_max": 0.9970014992503748
+          },
+          {
+            "pattern": "AE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 1.0105,
+            "p_max": 0.9940029985007496
+          },
+          {
+            "pattern": "AF",
+            "count": 3,
+            "groups": 3,
+            "null_mean": 1.82,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.676,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.1605,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BF",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 2.5115,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BH",
+            "count": 3,
+            "groups": 2,
+            "null_mean": 2.6645,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.6685,
+            "p_max": 0.9920039980009995
+          },
+          {
+            "pattern": "CE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.2475,
+            "p_max": 0.6806596701649176
+          },
+          {
+            "pattern": "CF",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 0.821,
+            "p_max": 0.7596201899050474
+          },
+          {
+            "pattern": "CH",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 3.263,
+            "p_max": 0.43928035982008995
+          },
+          {
+            "pattern": "DA",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.662,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.664,
+            "p_max": 0.9970014992503748
+          },
+          {
+            "pattern": "DH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EA",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 1.232,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.6585,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.26,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ED",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 2.7665,
+            "p_max": 0.5697151424287856
+          },
+          {
+            "pattern": "EH",
+            "count": 3,
+            "groups": 2,
+            "null_mean": 1.7425,
+            "p_max": 0.960519740129935
+          },
+          {
+            "pattern": "FA",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 1.5075,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FB",
+            "count": 3,
+            "groups": 2,
+            "null_mean": 1.976,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FD",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 1.674,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.344,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FH",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 2.3335,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HA",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 2.25,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HB",
+            "count": 4,
+            "groups": 2,
+            "null_mean": 3.169,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HC",
+            "count": 4,
+            "groups": 2,
+            "null_mean": 2.9895,
+            "p_max": 0.9890054972513743
+          },
+          {
+            "pattern": "HD",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 1.4975,
+            "p_max": 0.7056471764117941
+          },
+          {
+            "pattern": "HF",
+            "count": 5,
+            "groups": 3,
+            "null_mean": 4.7665,
+            "p_max": 1.0
+          }
+        ]
+      },
+      "orders_3": {
+        "total": 27,
+        "global_p": 0.4522738630684658,
+        "global_statistic": 43.49415982140127,
+        "observed": [
+          {
+            "pattern": "ADF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.664,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AEF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 1.0105,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "AFD",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.336,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BCB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3445,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BCF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.3315,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3155,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BEF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.5045,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.992,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.344,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BFH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3355,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BHB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.337,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "BHC",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CBF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.6685,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CEH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.2475,
+            "p_max": 0.6681659170414792
+          },
+          {
+            "pattern": "CFB",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.3315,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.5125,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHE",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.24,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "CHF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.5105,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DAD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.326,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DAF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.336,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "DFD",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.338,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EAF",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 1.232,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EBF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.4955,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "ECH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.26,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EFA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2515,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EHA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.252,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EHB",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 0.984,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EHC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2525,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "EHF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.254,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FBE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.656,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FBH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.6645,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.344,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHA",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.998,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.3355,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "FHF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HAF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.252,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HBH",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 2.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HCE",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.2475,
+            "p_max": 0.6681659170414792
+          },
+          {
+            "pattern": "HCF",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 0.4895,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HCH",
+            "count": 2,
+            "groups": 1,
+            "null_mean": 2.2525,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HDH",
+            "count": 1,
+            "groups": 1,
+            "null_mean": 1.0,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEA",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2425,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEB",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.5035,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEC",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.26,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEF",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.2515,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HEH",
+            "count": 0,
+            "groups": 0,
+            "null_mean": 0.24,
+            "p_max": 1.0
+          },
+          {
+            "pattern": "HFA",
+            "count": 2,
+            "groups": 2,
+            "null_mean": 1.256,
+            "p_max": 1.0
+          }
+        ]
+      }
+    }
+  },
+  "rows": [
+    {
+      "file": "data/expanded/D01.wav",
+      "source_name": "B_MAG01_EU_FN_FED01_201.wav",
+      "nominal_group": "MAG01",
+      "owner_group": "FED01",
+      "sha256": "e7a4fb8117e57038ebd485cfb141736bd961c0c35cdfb9f09f1d2c4b8ca07ce1",
+      "tokens": [
+        4,
+        7,
+        7,
+        5,
+        0
+      ],
+      "smooth_tokens": [
+        4,
+        7,
+        7,
+        5,
+        0
+      ],
+      "near_tokens": 5,
+      "distances": [
+        2.515523630523535,
+        1.3732020348807776,
+        1.334482470516184,
+        1.8086199185725989,
+        1.4415096591113372
+      ],
+      "starts_s": [
+        0.6425,
+        0.7225,
+        0.8025,
+        0.8825,
+        0.9625
+      ],
+      "event_frame_bounds": [
+        59,
+        111
+      ],
+      "used_frame_bounds": [
+        63,
+        107
+      ]
+    },
+    {
+      "file": "data/expanded/D02.wav",
+      "source_name": "B_MIN01_EU_FN_BEN01_104.wav",
+      "nominal_group": "MIN01",
+      "owner_group": "BEN01",
+      "sha256": "f39203af2cf1d14cede9df02bc11adb992f76e9cb63dfe92a497469b217b7ad3",
+      "tokens": [
+        0,
+        2,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        0,
+        0
+      ],
+      "smooth_tokens": [
+        5,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "near_tokens": 17,
+      "distances": [
+        2.7716593891167975,
+        2.7510579638090973,
+        1.9198742830286992,
+        1.2054395801788387,
+        1.0946307541624938,
+        1.1670691398434212,
+        1.4323800984148116,
+        1.6169241456584662,
+        1.812927477079159,
+        1.8561596128649995,
+        2.345190416187536,
+        1.419580032052494,
+        1.9435725264550996,
+        2.278365917222091,
+        2.1171115057333227,
+        2.044464683320936,
+        3.005406694581133
+      ],
+      "starts_s": [
+        0.5725,
+        0.6525,
+        0.7325,
+        0.8125,
+        0.8925,
+        0.9725,
+        1.0525,
+        1.1325,
+        1.2125,
+        1.2925,
+        1.3725,
+        1.4525,
+        1.5325,
+        1.6125,
+        1.6925,
+        1.7725,
+        1.8525
+      ],
+      "event_frame_bounds": [
+        52,
+        201
+      ],
+      "used_frame_bounds": [
+        56,
+        197
+      ]
+    },
+    {
+      "file": "data/expanded/D03.wav",
+      "source_name": "F_MAG01_EU_FN_FED01_301.wav",
+      "nominal_group": "MAG01",
+      "owner_group": "FED01",
+      "sha256": "d8ce09a3f0938002adf2e275bd0e9eef5105e492abb39b6870ce2d4aa653e189",
+      "tokens": [
+        4,
+        3
+      ],
+      "smooth_tokens": [
+        4,
+        3
+      ],
+      "near_tokens": 2,
+      "distances": [
+        1.8159892126526427,
+        1.7670620551828604
+      ],
+      "starts_s": [
+        0.6325,
+        0.7125
+      ],
+      "event_frame_bounds": [
+        58,
+        82
+      ],
+      "used_frame_bounds": [
+        62,
+        78
+      ]
+    },
+    {
+      "file": "data/expanded/D05.wav",
+      "source_name": "B_MIN01_EU_FN_BEN01_102.wav",
+      "nominal_group": "MIN01",
+      "owner_group": "BEN01",
+      "sha256": "f2429b900bc99cf7158f18cbccff8c66f78c6fe443ce619aa09fc76f9723469d",
+      "tokens": [
+        5,
+        5,
+        5,
+        5,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "smooth_tokens": [
+        5,
+        5,
+        5,
+        5,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "near_tokens": 24,
+      "distances": [
+        2.9985437954873233,
+        2.641622845466778,
+        3.021539176476986,
+        1.848156170168544,
+        2.1065861207498235,
+        1.903744942422023,
+        2.142687759908853,
+        2.4072918923501216,
+        1.6309274983771238,
+        1.951592077913213,
+        1.6179108620519358,
+        0.769064133744712,
+        1.0207539490319333,
+        1.2149200121351185,
+        1.9237806641450421,
+        2.092244078525061,
+        2.3196049955052476,
+        2.34165289699859,
+        3.085305832535191,
+        2.7586999574075937,
+        2.9209566150599247,
+        2.3908318828844224,
+        3.1063239093506136,
+        3.030163167541034
+      ],
+      "starts_s": [
+        0.6125,
+        0.6925,
+        0.7725,
+        0.8525,
+        0.9325,
+        1.0125,
+        1.0925,
+        1.1725,
+        1.2525,
+        1.3325,
+        1.4125,
+        1.4925,
+        1.5725,
+        1.6525,
+        1.7325,
+        1.8125,
+        1.8925,
+        1.9725,
+        2.0525,
+        2.1325,
+        2.2125,
+        2.2925,
+        2.3725,
+        2.4525
+      ],
+      "event_frame_bounds": [
+        56,
+        259
+      ],
+      "used_frame_bounds": [
+        60,
+        255
+      ]
+    },
+    {
+      "file": "data/expanded/D06.wav",
+      "source_name": "F_IND01_EU_FN_ELI01_201.wav",
+      "nominal_group": "IND01",
+      "owner_group": "ELI01",
+      "sha256": "ad5796b2d6f6bf866f1c3146b396060da696dca2341b2b66763457e93cf25ece",
+      "tokens": [
+        4,
+        2,
+        4,
+        7,
+        7,
+        7,
+        7,
+        1,
+        1
+      ],
+      "smooth_tokens": [
+        4,
+        4,
+        4,
+        7,
+        7,
+        7,
+        7,
+        1,
+        1
+      ],
+      "near_tokens": 9,
+      "distances": [
+        3.0896130721924617,
+        3.235585116040648,
+        3.161409944090406,
+        1.8380530471715417,
+        1.8918594934861146,
+        1.7795698660121233,
+        1.7060481530746014,
+        1.8989053880418418,
+        1.6999012083398883
+      ],
+      "starts_s": [
+        0.5725,
+        0.6525,
+        0.7325,
+        0.8125,
+        0.8925,
+        0.9725,
+        1.0525,
+        1.1325,
+        1.2125
+      ],
+      "event_frame_bounds": [
+        52,
+        134
+      ],
+      "used_frame_bounds": [
+        56,
+        130
+      ]
+    },
+    {
+      "file": "data/expanded/D07.wav",
+      "source_name": "F_MAT01_EU_FN_RIT01_103.wav",
+      "nominal_group": "MAT01",
+      "owner_group": "RIT01",
+      "sha256": "550912cfdffbf40acb4ed8e74bc1f1ae07d1bcf4f3ca2d2f10146c3bcf95a133",
+      "tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "near_tokens": 20,
+      "distances": [
+        1.6655562906842178,
+        1.6832362235400562,
+        1.7157926134107062,
+        1.9541744199910036,
+        1.699802309951797,
+        2.016165063209677,
+        3.092675111200781,
+        3.3094894440151466,
+        3.187213342513077,
+        2.8151818154009165,
+        2.8226438015122217,
+        3.1932694691438352,
+        3.110442835314692,
+        3.0010621715905104,
+        3.261676714247631,
+        3.4351646174586072,
+        2.3974147318584573,
+        1.7630989792221041,
+        1.7689805183035026,
+        1.7585496518292398,
+        1.5538376905122886,
+        1.7543572184227856
+      ],
+      "starts_s": [
+        0.0525,
+        0.1325,
+        0.2125,
+        0.2925,
+        0.3725,
+        0.4525,
+        0.5325,
+        0.6125,
+        0.6925,
+        0.7725,
+        0.8525,
+        0.9325,
+        1.0125,
+        1.0925,
+        1.1725,
+        1.2525,
+        1.3325,
+        1.4125,
+        1.4925,
+        1.5725,
+        1.6525,
+        1.7325
+      ],
+      "event_frame_bounds": [
+        0,
+        186
+      ],
+      "used_frame_bounds": [
+        4,
+        182
+      ]
+    },
+    {
+      "file": "data/expanded/D08.wav",
+      "source_name": "B_MAT01_EU_FN_RIT01_102.wav",
+      "nominal_group": "MAT01",
+      "owner_group": "RIT01",
+      "sha256": "a87a2ba6a2b19e5fd917f16f7eca1a49beb9182050daa907c4440f6b7f394412",
+      "tokens": [
+        1,
+        1,
+        4,
+        2,
+        2,
+        2,
+        5,
+        5,
+        5,
+        5,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "smooth_tokens": [
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        5,
+        5,
+        5,
+        5,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "near_tokens": 17,
+      "distances": [
+        1.3724394351578684,
+        1.670174415427341,
+        2.2416138664600394,
+        3.0170154848297392,
+        2.270067423396633,
+        2.4671266122540048,
+        2.3068011393751084,
+        2.1010734827603015,
+        2.3604033898387473,
+        2.6308710308321523,
+        2.66224241309355,
+        1.782584139107192,
+        1.380837405753133,
+        1.4686725522213762,
+        1.4172916257112134,
+        1.466011403796062,
+        1.4265239865511463
+      ],
+      "starts_s": [
+        0.3425,
+        0.4225,
+        0.5025,
+        0.5825,
+        0.6625,
+        0.7425,
+        0.8225,
+        0.9025,
+        0.9825,
+        1.0625,
+        1.1425,
+        1.2225,
+        1.3025,
+        1.3825,
+        1.4625,
+        1.5425,
+        1.6225
+      ],
+      "event_frame_bounds": [
+        29,
+        173
+      ],
+      "used_frame_bounds": [
+        33,
+        169
+      ]
+    },
+    {
+      "file": "data/expanded/D09.wav",
+      "source_name": "B_IND01_EU_FN_ELI01_101.wav",
+      "nominal_group": "IND01",
+      "owner_group": "ELI01",
+      "sha256": "65442e1774c18244ea47f07a08c0eb3928b96733a48f2d211c99ef81a4515796",
+      "tokens": [
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ],
+      "smooth_tokens": [
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ],
+      "near_tokens": 8,
+      "distances": [
+        2.920118246719748,
+        2.294037529656642,
+        2.6506236489762016,
+        3.0593615612738105,
+        2.7670223319126954,
+        2.1676807678716874,
+        2.6535271697384077,
+        2.8504530364670453
+      ],
+      "starts_s": [
+        0.6225,
+        0.7025,
+        0.7825,
+        0.8625,
+        0.9425,
+        1.0225,
+        1.1025,
+        1.1825
+      ],
+      "event_frame_bounds": [
+        57,
+        132
+      ],
+      "used_frame_bounds": [
+        61,
+        128
+      ]
+    },
+    {
+      "file": "data/expanded/D10.wav",
+      "source_name": "F_MIN01_EU_FN_BEN01_103.wav",
+      "nominal_group": "MIN01",
+      "owner_group": "BEN01",
+      "sha256": "53bc0fe0aac3b2f623b23093e961810f77df222defbe845c34dde533aaab0ea1",
+      "tokens": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "smooth_tokens": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "near_tokens": 4,
+      "distances": [
+        2.642938847331163,
+        2.558140875828728,
+        1.7399378765090872,
+        1.5034904262614013
+      ],
+      "starts_s": [
+        0.5625,
+        0.6425,
+        0.7225,
+        0.8025
+      ],
+      "event_frame_bounds": [
+        51,
+        98
+      ],
+      "used_frame_bounds": [
+        55,
+        94
+      ]
+    },
+    {
+      "file": "data/expanded/D12.wav",
+      "source_name": "B_MIN01_EU_FN_BEN01_103.wav",
+      "nominal_group": "MIN01",
+      "owner_group": "BEN01",
+      "sha256": "1915fca5b77905f7a4056bf32ca922d3c231e3b5e0df490d93151e10a453d4e9",
+      "tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        0,
+        5,
+        5
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        5
+      ],
+      "near_tokens": 19,
+      "distances": [
+        1.3784579774369348,
+        1.095872242423547,
+        1.6822921314569093,
+        1.5025467523118037,
+        1.4072649273301219,
+        1.5361915008203932,
+        1.1704894580095109,
+        1.87606522592408,
+        1.6455594766739343,
+        2.1733823582119824,
+        1.7256003436781924,
+        1.2255160755868675,
+        1.8870492300133945,
+        2.0227382617332674,
+        1.6564439516825331,
+        1.3670753956800117,
+        1.8986553821861958,
+        1.8960002831054685,
+        2.31023837171129
+      ],
+      "starts_s": [
+        0.7225,
+        0.8025,
+        0.8825,
+        0.9625,
+        1.0425,
+        1.1225,
+        1.2025,
+        1.2825,
+        1.3625,
+        1.4425,
+        1.5225,
+        1.6025,
+        1.6825,
+        1.7625,
+        1.8425,
+        1.9225,
+        2.0025,
+        2.0825,
+        2.1625
+      ],
+      "event_frame_bounds": [
+        67,
+        234
+      ],
+      "used_frame_bounds": [
+        71,
+        230
+      ]
+    },
+    {
+      "file": "data/expanded/D13.wav",
+      "source_name": "F_MAT01_EU_FN_RIT01_102.wav",
+      "nominal_group": "MAT01",
+      "owner_group": "RIT01",
+      "sha256": "08f4dbbf336a578eb1f1fc48c781385ce588bb22fc31c839c2ae20aecf85edfb",
+      "tokens": [
+        7,
+        1,
+        7,
+        7,
+        1,
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5,
+        2,
+        2,
+        4,
+        7,
+        1,
+        1,
+        1,
+        7
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        7,
+        7,
+        1,
+        7,
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "near_tokens": 19,
+      "distances": [
+        1.7980136933220896,
+        1.9130398837796958,
+        1.8100512136521654,
+        1.9278029913993426,
+        1.5618903706650775,
+        2.0904189641211772,
+        2.7886692245837255,
+        2.9458804259104068,
+        2.201876562980029,
+        2.623194346593009,
+        2.5525480778526473,
+        3.0589011895310554,
+        3.2054187625531214,
+        3.0327906112146037,
+        3.3580731172773364,
+        1.8435057863239208,
+        1.941200988496234,
+        1.804990212555163,
+        1.9292436803156137,
+        1.9573281173748895
+      ],
+      "starts_s": [
+        0.0525,
+        0.1325,
+        0.2125,
+        0.2925,
+        0.3725,
+        0.4525,
+        0.5325,
+        0.6125,
+        0.6925,
+        0.7725,
+        0.8525,
+        0.9325,
+        1.0125,
+        1.0925,
+        1.1725,
+        1.2525,
+        1.3325,
+        1.4125,
+        1.4925,
+        1.5725
+      ],
+      "event_frame_bounds": [
+        0,
+        174
+      ],
+      "used_frame_bounds": [
+        4,
+        170
+      ]
+    },
+    {
+      "file": "data/expanded/D14.wav",
+      "source_name": "F_SPI01_EU_MN_NAI01_301.wav",
+      "nominal_group": "SPI01",
+      "owner_group": "NAI01",
+      "sha256": "d58c64f1d398668df41d53099bb591254e42cc6f4e21d654ce2b9e409d310a5f",
+      "tokens": [
+        3,
+        0,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        5,
+        3,
+        3
+      ],
+      "smooth_tokens": [
+        3,
+        0,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3
+      ],
+      "near_tokens": 11,
+      "distances": [
+        2.3009779919735895,
+        2.004963657322424,
+        1.812747125356521,
+        1.435214763185738,
+        1.7441562791392298,
+        2.0613713499839195,
+        2.2767129918128868,
+        3.0506880496413378,
+        3.0111012133140305,
+        3.246581192247276,
+        2.8788418139896272
+      ],
+      "starts_s": [
+        0.6925,
+        0.7725,
+        0.8525,
+        0.9325,
+        1.0125,
+        1.0925,
+        1.1725,
+        1.2525,
+        1.3325,
+        1.4125,
+        1.4925
+      ],
+      "event_frame_bounds": [
+        64,
+        161
+      ],
+      "used_frame_bounds": [
+        68,
+        157
+      ]
+    },
+    {
+      "file": "data/expanded/D15.wav",
+      "source_name": "B_MAG01_EU_FN_FED01_102.wav",
+      "nominal_group": "MAG01",
+      "owner_group": "FED01",
+      "sha256": "5d5d6976d60a52f9bfcf858a664ab8f91e70e01d419bc789443eed266851e607",
+      "tokens": [
+        4,
+        4,
+        0,
+        0,
+        5,
+        5,
+        0
+      ],
+      "smooth_tokens": [
+        4,
+        4,
+        0,
+        0,
+        5,
+        5,
+        5
+      ],
+      "near_tokens": 7,
+      "distances": [
+        2.7432357179050118,
+        1.8843364607055877,
+        1.4318525949257273,
+        2.2151233987240233,
+        1.7846809634255751,
+        2.201702997699167,
+        2.7938056354190737
+      ],
+      "starts_s": [
+        0.5525,
+        0.6325,
+        0.7125,
+        0.7925,
+        0.8725,
+        0.9525,
+        1.0325
+      ],
+      "event_frame_bounds": [
+        50,
+        115
+      ],
+      "used_frame_bounds": [
+        54,
+        111
+      ]
+    },
+    {
+      "file": "data/expanded/D16.wav",
+      "source_name": "F_IND01_EU_FN_ELI01_202.wav",
+      "nominal_group": "IND01",
+      "owner_group": "ELI01",
+      "sha256": "3ae92c09ec4a709c38a8238541e0380ec0a7df9c9dc87b1ffb98335a0b2f2297",
+      "tokens": [
+        2,
+        2
+      ],
+      "smooth_tokens": [
+        2,
+        2
+      ],
+      "near_tokens": 2,
+      "distances": [
+        2.0843568449258423,
+        2.1438882434280475
+      ],
+      "starts_s": [
+        0.5825,
+        0.6625
+      ],
+      "event_frame_bounds": [
+        57,
+        74
+      ],
+      "used_frame_bounds": [
+        57,
+        74
+      ]
+    },
+    {
+      "file": "data/expanded/D17.wav",
+      "source_name": "B_IND01_EU_FN_ELI01_201.wav",
+      "nominal_group": "IND01",
+      "owner_group": "ELI01",
+      "sha256": "749a7e686bd75cd8f81839c937b6e4e97cad0faba46bf36d90e30b14cf5066e2",
+      "tokens": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "smooth_tokens": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "near_tokens": 6,
+      "distances": [
+        2.0389188714853903,
+        2.2426201245277,
+        2.5421468484778864,
+        2.662319858145753,
+        2.7558626045374575,
+        3.2255365446197284
+      ],
+      "starts_s": [
+        0.6625,
+        0.7425,
+        0.8225,
+        0.9025,
+        0.9825,
+        1.0625
+      ],
+      "event_frame_bounds": [
+        61,
+        123
+      ],
+      "used_frame_bounds": [
+        65,
+        119
+      ]
+    },
+    {
+      "file": "data/expanded/D18.wav",
+      "source_name": "B_SPI01_EU_MN_NAI01_301.wav",
+      "nominal_group": "SPI01",
+      "owner_group": "NAI01",
+      "sha256": "60d0ae30f24231c288492aed9d1d7196dfe831bb580124f500f03a8bcd487087",
+      "tokens": [
+        5,
+        7,
+        2,
+        5,
+        5,
+        5,
+        3
+      ],
+      "smooth_tokens": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3
+      ],
+      "near_tokens": 7,
+      "distances": [
+        1.9835069251702946,
+        2.2167907185073052,
+        1.926274742540724,
+        2.1596795893262404,
+        2.084487128273842,
+        1.7538000557263071,
+        2.869462628631746
+      ],
+      "starts_s": [
+        0.6025,
+        0.6825,
+        0.7625,
+        0.8425,
+        0.9225,
+        1.0025,
+        1.0825
+      ],
+      "event_frame_bounds": [
+        55,
+        124
+      ],
+      "used_frame_bounds": [
+        59,
+        120
+      ]
+    },
+    {
+      "file": "data/expanded/D20.wav",
+      "source_name": "F_MAG01_EU_FN_FED01_201.wav",
+      "nominal_group": "MAG01",
+      "owner_group": "FED01",
+      "sha256": "d1e45b91119f18197f9b0efd7fd96ca9185ead7645afbf33660f2e59260b8e11",
+      "tokens": [
+        7,
+        7,
+        7,
+        7,
+        5
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        7,
+        7,
+        5
+      ],
+      "near_tokens": 5,
+      "distances": [
+        1.3535973067794091,
+        1.232175638397904,
+        1.2218584660985596,
+        1.5609572370898401,
+        1.5897776099563128
+      ],
+      "starts_s": [
+        0.6125,
+        0.6925,
+        0.7725,
+        0.8525,
+        0.9325
+      ],
+      "event_frame_bounds": [
+        56,
+        111
+      ],
+      "used_frame_bounds": [
+        60,
+        107
+      ]
+    },
+    {
+      "file": "data/expanded/D21.wav",
+      "source_name": "B_MAT01_EU_FN_RIT01_301.wav",
+      "nominal_group": "MAT01",
+      "owner_group": "RIT01",
+      "sha256": "75591331586aa62fd9fa92594bfb42c1a126b5139061da5d8960ab5bfe3c0952",
+      "tokens": [
+        5,
+        1,
+        1,
+        1,
+        7,
+        1,
+        7
+      ],
+      "smooth_tokens": [
+        5,
+        1,
+        1,
+        1,
+        7,
+        7,
+        1
+      ],
+      "near_tokens": 7,
+      "distances": [
+        1.1266136384545213,
+        1.6155093756460255,
+        1.4342951513838345,
+        1.3586559756112728,
+        1.6910415317718317,
+        2.5223188384944675,
+        1.7780392065772401
+      ],
+      "starts_s": [
+        0.1425,
+        0.2225,
+        0.3025,
+        0.3825,
+        0.4625,
+        0.5425,
+        0.6225
+      ],
+      "event_frame_bounds": [
+        9,
+        80
+      ],
+      "used_frame_bounds": [
+        13,
+        76
+      ]
+    },
+    {
+      "file": "data/expanded/D22.wav",
+      "source_name": "F_IND01_EU_FN_ELI01_301.wav",
+      "nominal_group": "IND01",
+      "owner_group": "ELI01",
+      "sha256": "f8c25e0908ae07950f7c3ca6fedc9ab0ebc7a6b9c1400f5a74fa66dcf182bf47",
+      "tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        7,
+        1,
+        1,
+        7,
+        7,
+        7
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        7,
+        1,
+        7,
+        7,
+        7
+      ],
+      "near_tokens": 18,
+      "distances": [
+        2.094672530807284,
+        1.6126537793353786,
+        1.8405252671203602,
+        1.7876390289206419,
+        1.9238695885917578,
+        1.8805044408639386,
+        2.018705859934571,
+        3.0449510149686043,
+        2.4869972492648986,
+        2.711683239717351,
+        3.13818524850898,
+        2.9821069840102785,
+        3.3618328058249674,
+        2.7246390441210777,
+        1.907964472165032,
+        1.6036658071687202,
+        1.9394877556924381,
+        1.7934034892391009,
+        1.8399078412962402
+      ],
+      "starts_s": [
+        0.0525,
+        0.1325,
+        0.2125,
+        0.2925,
+        0.3725,
+        0.4525,
+        0.5325,
+        0.6125,
+        0.6925,
+        0.7725,
+        0.8525,
+        0.9325,
+        1.0125,
+        1.0925,
+        1.1725,
+        1.2525,
+        1.3325,
+        1.4125,
+        1.4925
+      ],
+      "event_frame_bounds": [
+        0,
+        163
+      ],
+      "used_frame_bounds": [
+        4,
+        159
+      ]
+    },
+    {
+      "file": "data/expanded/D23.wav",
+      "source_name": "F_MAG01_EU_FN_FED01_102.wav",
+      "nominal_group": "MAG01",
+      "owner_group": "FED01",
+      "sha256": "afb438b1a65aa1e22922c0eceaf639327bd6a6f03aed44abc2eb33f40fb4f272",
+      "tokens": [
+        7,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        0,
+        0,
+        0,
+        0
+      ],
+      "near_tokens": 6,
+      "distances": [
+        1.7262974934680702,
+        1.9177555286599977,
+        1.810005951357476,
+        1.8608537149550113,
+        1.6376082289871414,
+        1.8669704417274529
+      ],
+      "starts_s": [
+        0.5725,
+        0.6525,
+        0.7325,
+        0.8125,
+        0.8925,
+        0.9725
+      ],
+      "event_frame_bounds": [
+        52,
+        115
+      ],
+      "used_frame_bounds": [
+        56,
+        111
+      ]
+    },
+    {
+      "file": "data/expanded/D24.wav",
+      "source_name": "B_MAG01_EU_FN_FED01_301.wav",
+      "nominal_group": "MAG01",
+      "owner_group": "FED01",
+      "sha256": "2c8d3fa9350f2886981ccf747eee667135ae180de6d86bc1ddd63a998ff37d54",
+      "tokens": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "smooth_tokens": [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      "near_tokens": 9,
+      "distances": [
+        0.7760588603970886,
+        1.7338965705721174,
+        1.1386388746995855,
+        1.2598427226727011,
+        0.9446369975793011,
+        1.419821797837031,
+        2.3508971854727396,
+        1.5335760780594563,
+        1.6467415739808815
+      ],
+      "starts_s": [
+        0.6525,
+        0.7325,
+        0.8125,
+        0.8925,
+        0.9725,
+        1.0525,
+        1.1325,
+        1.2125,
+        1.2925
+      ],
+      "event_frame_bounds": [
+        60,
+        142
+      ],
+      "used_frame_bounds": [
+        64,
+        138
+      ]
+    },
+    {
+      "file": "data/expanded/D25.wav",
+      "source_name": "B_MAT01_EU_FN_RIT01_201.wav",
+      "nominal_group": "MAT01",
+      "owner_group": "RIT01",
+      "sha256": "b099dd3d7ef7368c79f7931a755c989f00b2670bf5163f6ea8349575fd1ef08d",
+      "tokens": [
+        4,
+        1,
+        1,
+        2,
+        2
+      ],
+      "smooth_tokens": [
+        4,
+        1,
+        1,
+        5,
+        5
+      ],
+      "near_tokens": 5,
+      "distances": [
+        1.9421923505942522,
+        2.0655634534356935,
+        1.7449998690412298,
+        2.476141653249362,
+        3.1738563262699717
+      ],
+      "starts_s": [
+        0.5525,
+        0.6325,
+        0.7125,
+        0.7925,
+        0.8725
+      ],
+      "event_frame_bounds": [
+        50,
+        105
+      ],
+      "used_frame_bounds": [
+        54,
+        101
+      ]
+    },
+    {
+      "file": "data/expanded/D26.wav",
+      "source_name": "F_SPI01_EU_MN_NAI01_201.wav",
+      "nominal_group": "SPI01",
+      "owner_group": "NAI01",
+      "sha256": "1b8271ef2112761e75ef6f62a1642e083dd3e7b3876c6f2f40c0ee0420cdb55b",
+      "tokens": [
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0,
+        5,
+        5,
+        0,
+        0
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        0,
+        0
+      ],
+      "near_tokens": 13,
+      "distances": [
+        1.8292124653755446,
+        1.5362255695644724,
+        1.564340580575945,
+        1.1899298259486053,
+        1.840541184567832,
+        2.136073875654031,
+        2.36435509418755,
+        2.0131997631576333,
+        1.7583624747547228,
+        1.6389242371134374,
+        1.4674623138116485,
+        1.357054540678046,
+        1.416873124661917
+      ],
+      "starts_s": [
+        0.6325,
+        0.7125,
+        0.7925,
+        0.8725,
+        0.9525,
+        1.0325,
+        1.1125,
+        1.1925,
+        1.2725,
+        1.3525,
+        1.4325,
+        1.5125,
+        1.5925
+      ],
+      "event_frame_bounds": [
+        58,
+        175
+      ],
+      "used_frame_bounds": [
+        62,
+        171
+      ]
+    },
+    {
+      "file": "data/expanded/D28.wav",
+      "source_name": "B_SPI01_EU_MN_NAI01_102.wav",
+      "nominal_group": "SPI01",
+      "owner_group": "NAI01",
+      "sha256": "d789a21931b3b8418020411f7117211bdb20c8e199866d95e6510499b6064bfe",
+      "tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        3,
+        3,
+        3,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        1,
+        7,
+        7
+      ],
+      "smooth_tokens": [
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        3,
+        3,
+        3,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "near_tokens": 19,
+      "distances": [
+        1.8275724352511307,
+        2.1740666565623163,
+        2.0981402296729086,
+        1.9989035701130184,
+        1.9940653269170712,
+        1.9372711434084675,
+        1.8906523235427886,
+        2.0374132479776783,
+        2.2587603905365086,
+        2.00423476545226,
+        2.509762301621367,
+        2.5500232875975706,
+        3.1531313451573966,
+        3.5066352341008633,
+        2.1422811927318675,
+        1.9362805528286742,
+        2.093427951394183,
+        1.9815754581500749,
+        2.1035573452943703,
+        2.0840791732208865
+      ],
+      "starts_s": [
+        0.0525,
+        0.1325,
+        0.2125,
+        0.2925,
+        0.3725,
+        0.4525,
+        0.5325,
+        0.6125,
+        0.6925,
+        0.7725,
+        0.8525,
+        0.9325,
+        1.0125,
+        1.0925,
+        1.1725,
+        1.2525,
+        1.3325,
+        1.4125,
+        1.4925,
+        1.5725
+      ],
+      "event_frame_bounds": [
+        0,
+        173
+      ],
+      "used_frame_bounds": [
+        4,
+        169
+      ]
+    },
+    {
+      "file": "data/day1/catmeows/B_DAK01_MC_FN_SIM01_102.wav",
+      "source_name": "B_DAK01_MC_FN_SIM01_102.wav",
+      "nominal_group": "DAK01",
+      "owner_group": "SIM01",
+      "sha256": "a81eacaee2216f8f6e8dc0d4cab414d007a37c432b15c2294f29d7e8282898d5",
+      "tokens": [
+        5,
+        5,
+        5
+      ],
+      "smooth_tokens": [
+        5,
+        5,
+        5
+      ],
+      "near_tokens": 3,
+      "distances": [
+        2.060993506691696,
+        2.6628842909492803,
+        1.9726633638595976
+      ],
+      "starts_s": [
+        0.5625,
+        0.6425,
+        0.7225
+      ],
+      "event_frame_bounds": [
+        51,
+        88
+      ],
+      "used_frame_bounds": [
+        55,
+        84
+      ]
+    },
+    {
+      "file": "data/day1/catmeows/F_DAK01_MC_FN_SIM01_301.wav",
+      "source_name": "F_DAK01_MC_FN_SIM01_301.wav",
+      "nominal_group": "DAK01",
+      "owner_group": "SIM01",
+      "sha256": "0d1b3765d81673c00b01839ab70fb4cc06670418b1b4a7401da1a5a0d2dc2ae9",
+      "tokens": [
+        4,
+        0,
+        1,
+        0,
+        5,
+        5
+      ],
+      "smooth_tokens": [
+        4,
+        0,
+        0,
+        0,
+        5,
+        5
+      ],
+      "near_tokens": 6,
+      "distances": [
+        2.1468021929136016,
+        2.205223831622454,
+        2.969752052929151,
+        2.1542663957062373,
+        2.011248060152759,
+        1.2752291064635433
+      ],
+      "starts_s": [
+        0.5525,
+        0.6325,
+        0.7125,
+        0.7925,
+        0.8725,
+        0.9525
+      ],
+      "event_frame_bounds": [
+        50,
+        107
+      ],
+      "used_frame_bounds": [
+        54,
+        103
+      ]
+    },
+    {
+      "file": "data/day1/catmeows/I_DAK01_MC_FN_SIM01_101.wav",
+      "source_name": "I_DAK01_MC_FN_SIM01_101.wav",
+      "nominal_group": "DAK01",
+      "owner_group": "SIM01",
+      "sha256": "e523e76559f3f8cacb887381d7009ba3a1428679a3237a193f9464be883fcc44",
+      "tokens": [
+        1,
+        5,
+        1,
+        5,
+        5,
+        5,
+        0,
+        4
+      ],
+      "smooth_tokens": [
+        1,
+        1,
+        5,
+        5,
+        5,
+        5,
+        1,
+        4
+      ],
+      "near_tokens": 8,
+      "distances": [
+        2.29578760300137,
+        2.2885155821046865,
+        1.770261171107957,
+        1.2470727462316653,
+        1.3431292775490944,
+        1.7096128767155734,
+        2.7198539620796467,
+        2.158441518919549
+      ],
+      "starts_s": [
+        0.5825,
+        0.6625,
+        0.7425,
+        0.8225,
+        0.9025,
+        0.9825,
+        1.0625,
+        1.1425
+      ],
+      "event_frame_bounds": [
+        53,
+        129
+      ],
+      "used_frame_bounds": [
+        57,
+        125
+      ]
+    }
+  ],
+  "excluded": []
+}
